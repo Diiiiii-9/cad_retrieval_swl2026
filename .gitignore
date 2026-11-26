@@ -74,3 +74,9 @@ checkpoints/**/previous_model_*/
 checkpoints/ablation/**/*.pth
 checkpoints/ablation/**/*.bin
 checkpoints/ablation/**/*.pkl
+
+# 10. Local archives and backups (share via LRZ Sync+Share, not GitHub)
+*.tar.gz
+*.zip
+data/raw_step/fusion360_stl/
+app_old.py
